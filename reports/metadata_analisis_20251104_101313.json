@@ -1,0 +1,52 @@
+{
+  "timestamp": "20251104_101313",
+  "dataset_info": {
+    "total_records": 150137,
+    "columns": [
+      "FECHA_INSCRIPCION",
+      "GENERO_DESC",
+      "DISTRITO_COD",
+      "DISTRITO_DESC",
+      "EDAD",
+      "NACIONALIDAD_DESC",
+      "OBJETIVOPROFESIONAL1_COD",
+      "OBJETIVOPROFESIONAL1_DESC",
+      "OBJETIVOPROFESIONAL2_COD",
+      "OBJETIVOPROFESIONAL2_DESC",
+      "OBJETIVOPROFESIONAL3_COD",
+      "OBJETIVOPROFESIONAL3_DESC",
+      "FX_CARGA",
+      "MES_INSCRIPCION",
+      "ANYO_INSCRIPCION"
+    ],
+    "date_range": {
+      "min_year": 2017,
+      "max_year": 2025
+    },
+    "geographic_coverage": 22,
+    "nationality_diversity": 4
+  },
+  "quality_metrics": {
+    "total_rows": 150137,
+    "missing_values": "201529",
+    "duplicates": "3593",
+    "outliers": 1
+  },
+  "key_insights": {
+    "peak_month": "jun",
+    "dominant_profile": {
+      "age": "46",
+      "gender": "Mujer",
+      "district": "OTRO MUNICIPIO"
+    },
+    "concentration_ratio": 48.217294870684775,
+    "diversity_score": 4
+  },
+  "analysis_completeness": {
+    "statistical_analysis": true,
+    "quality_assessment": true,
+    "visualizations": true,
+    "business_insights": true,
+    "recommendations": true
+  }
+}

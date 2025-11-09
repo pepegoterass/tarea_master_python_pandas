@@ -1,0 +1,53 @@
+{
+  "resumen_por_distrito": {
+    "OTRO MUNICIPIO": 23768,
+    "PUENTE DE VALLECAS": 15356,
+    "CARABANCHEL": 13022,
+    "LATINA": 10251,
+    "VILLAVERDE": 9995,
+    "CIUDAD LINEAL": 7897,
+    "USERA": 7560,
+    "TETUÁN": 7433,
+    "SAN BLAS - CANILLEJAS": 6059,
+    "VICÁLVARO": 5678,
+    "VILLA DE VALLECAS": 5510,
+    "ARGANZUELA": 5460,
+    "CENTRO": 5094,
+    "FUENCARRAL-EL PARDO": 4691,
+    "HORTALEZA": 4534,
+    "MORATALAZ": 3754,
+    "RETIRO": 2770,
+    "CHAMBERÍ": 2498,
+    "CHAMARTÍN": 2255,
+    "BARAJAS": 2255,
+    "SALAMANCA": 2247,
+    "MONCLOA-ARAVACA": 2050
+  },
+  "resumen_por_mes": {
+    "jun": 17657,
+    "feb": 14786,
+    "mar": 14632,
+    "may": 14015,
+    "abr": 13436,
+    "oct": 13344,
+    "nov": 12900,
+    "dic": 10779,
+    "sep": 10552,
+    "ene": 10484,
+    "jul": 10213,
+    "ago": 7339
+  },
+  "resumen_por_genero": {
+    "Mujer": 94307,
+    "Hombre": 55830
+  },
+  "estadisticas_edad": {
+    "media": 39.56589648121383,
+    "mediana": 40.0,
+    "desviacion_estandar": 12.741106868135772,
+    "rango": [
+      16,
+      89
+    ]
+  }
+}
